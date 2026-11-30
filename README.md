@@ -1,6 +1,6 @@
 # lantern-shallows-recorder
 
-Frame-exact **1080p60 recorder** and **scripted-playthrough director** for browser pages that mix a WebGL canvas with DOM overlays (HUD, menus, title cards). It was written to record *Lantern Shallows*, a single-file three.js game, for a launch video. The recorder is generic; `tools/scenario.js` is the film script for that one game and uses its `window.__game` hooks.
+Frame-exact **1080p60 recorder** and **scripted-playthrough director** for browser pages that mix a WebGL canvas with DOM overlays (HUD, menus, title cards). It was written to record [*Lantern Shallows*](https://github.com/ChetasLua/lantern-shallows), a single-file three.js game, for a launch video. The recorder is generic; `tools/scenario.js` is the film script for that one game and uses its `window.__game` hooks.
 
 Zero npm dependencies. Plain JavaScript and Python. The game itself is **not** included.
 
